@@ -1,1 +1,0 @@
-# sviridova-family-tree
